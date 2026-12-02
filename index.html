@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reovex AI Assistant</title>
+<style>
+body{font-family:Arial;background:#101827;color:white;text-align:center;padding:20px}
+.box{max-width:500px;margin:auto;background:#1e293b;padding:20px;border-radius:15px}
+h1{color:#38d9a9}
+input{width:90%;padding:13px;border-radius:8px;border:0;margin:10px 0}
+button{padding:12px 25px;background:#10b981;color:white;border:0;border-radius:8px}
+a{color:#38d9a9}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>Reovex AI Assistant</h1>
+<h3>Welcome to Reovex.io</h3>
+<p>Ask anything about Reovex business.</p>
+<input id="question" placeholder="Apna sawal likhein...">
+<br>
+<button onclick="ask()">Ask Question</button>
+<p id="answer"></p>
+<hr>
+<p>Admin Contact: 03376479074</p>
+<p>Email: tradeofmind092@gmail.com</p>
+<a href="https://reovex.io/r/6013">Join Reovex</a>
+</div>
+<script>
+function ask(){
+let q=document.getElementById("question").value;
+if(!q.trim()){alert("Please write your question");return;}
+document.getElementById("answer").innerText=
+"Thank you! Your question: "+q+
+" . For details contact Reovex Admin.";
+}
+</script>
+</body>
+</html>
